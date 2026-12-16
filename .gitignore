@@ -1,8 +1,13 @@
-__pycache__/
-*.py[cod]
 *.egg-info/
 *.egg-link
-.venv/
-reports/
+*.py[cod]
+*.pyc
+.env
+.env.*
 .idea/
+.venv/
 .vscode/
+__pycache__/
+dist/*.tmp
+node_modules/
+reports/
