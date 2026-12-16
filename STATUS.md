@@ -19,7 +19,7 @@ Files:
 - `tests/test_analyzer.py` — canned-completion parsing tests
 - `tests/test_report.py` — report file content/name tests
 - `pyproject.toml` — installable package with `resale-analyzer` console script
-- `README.md` — usage with copy-paste commands, credits Asdale Dynamics, LLC
+- `README.md` — usage with copy-paste commands, example output, troubleshooting, credits Asdale Dynamics, LLC
 - `LICENSE` — MIT, Copyright (c) 2026 Asdale Dynamics, LLC
 - `idea.md` — product idea with VERDICT: BUILD
 
@@ -46,6 +46,7 @@ resale-analyzer --endpoint http://localhost:1234/v1 --model qwen2.5 --item "..."
 - `resale-analyzer --help` runs.
 - End-to-end against a mock local endpoint: report written to `reports/` with titles, keywords, suggested price, reasoning, and summary.
 - No TODO/FIXME/placeholder/stub content. No `.github/workflows`. No secrets or personal data in files.
+- README includes Usage section with copy-paste commands, example output, and troubleshooting.
 
 ## Known gaps
 
@@ -53,3 +54,12 @@ resale-analyzer --endpoint http://localhost:1234/v1 --model qwen2.5 --item "..."
 - Price guidance comes from the model's general knowledge, not live sold-listing data from eBay/Amazon.
 - Output parsing depends on the model returning the documented section headers; unusual model output may produce empty fields.
 - Config file path is fixed at `~/.resale-listing-analyzer/config.json`.
+- No support for streaming responses or batch analysis of multiple items at once.
+
+## Style & Quality
+
+- Code follows project conventions: no comments, clear warm style, local-first
+- All tests pass offline with mock endpoints
+- MIT License with exact copyright: "Copyright (c) 2026 Asdale Dynamics, LLC"
+- Asdale Dynamics, LLC credited in README
+- Git initialized with clean commits (no co-author trailers)
