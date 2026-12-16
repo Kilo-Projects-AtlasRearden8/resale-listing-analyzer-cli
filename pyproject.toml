@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "resale-listing-analyzer"
+version = "0.1.0"
+description = "Local-first CLI that analyzes resale listings (titles, keywords, price) using a local OpenAI-compatible LLM endpoint."
+requires-python = ">=3.9"
+readme = "README.md"
+license = {text = "MIT"}
+authors = [{name = "Asdale Dynamics, LLC"}]
+keywords = ["resale", "ebay", "amazon", "llm", "ollama", "cli", "local-first"]
+
+[project.scripts]
+resale-analyzer = "resale_listing_analyzer.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["resale_listing_analyzer*"]
