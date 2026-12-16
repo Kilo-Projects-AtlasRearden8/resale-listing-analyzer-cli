@@ -1,2 +1,0 @@
-[console_scripts]
-resale-analyzer = resale_listing_analyzer.cli:main
